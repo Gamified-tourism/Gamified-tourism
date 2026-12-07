@@ -7,7 +7,7 @@
 **Genre:** Hybrid Tourism Adventure, Quiz and Virtual Exploration  
 **Platform:** Mobile-first Web Application (PWA)
 
----
+--
 
 ## 1. Game Vision
 
